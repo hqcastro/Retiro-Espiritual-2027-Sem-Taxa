@@ -1,9 +1,10 @@
-const CACHE_NAME = "retiro-ibct-v99-2026-12-11";
+const CACHE_NAME = "retiro-ibct-v101-2026-12-11";
 const ARQUIVOS_LOCAIS = [
   "./",
   "./index.html",
   "./manifest.json",
   "./icon.svg",
+  "./icon-192.png",
   "./folha_exercicio_tesouraria_sem_taxa-v60.pdf",
   "./guia_tesouraria_retiro_2027_atualizado-v60.pdf",
   "./indice_geral_retiro_espiritual_2027-v60.pdf",
