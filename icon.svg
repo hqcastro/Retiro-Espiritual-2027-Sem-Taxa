@@ -1,7 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <rect width="128" height="128" rx="24" fill="#1f3864"/>
-  <rect x="14" y="14" width="100" height="4" rx="2" fill="#f59e0b"/>
-  <text x="64" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#ffffff">IBCT</text>
-  <text x="64" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#fde68a">RETIRO 27</text>
-  <rect x="14" y="110" width="100" height="4" rx="2" fill="#f59e0b"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="36" fill="#6A1609"/>
+  <!-- Top-left organic tile -->
+  <path d="M12,12 H86 V86 H12 Z" fill="#F23805" opacity="0.95"/>
+  <rect x="12" y="12" width="76" height="76" rx="22" fill="#F23805"/>
+  <!-- Top-right organic tile (leaf curve top-right) -->
+  <path d="M100,12 H142 A38,38 0 0 1 180,50 V88 H100 Z" fill="#8E2009"/>
+  <!-- Bottom-left organic tile (leaf curve bottom-left) -->
+  <path d="M12,100 H88 V180 H50 A38,38 0 0 1 12,142 Z" fill="#A4280B"/>
+  <!-- Bottom-right rounded tile -->
+  <rect x="100" y="100" width="80" height="80" rx="22" fill="#E35A43"/>
+
+  <!-- High-contrast central band for crisp legibility on phone home screen -->
+  <rect x="14" y="42" width="164" height="108" rx="22" fill="#4A0D04" fill-opacity="0.88" stroke="#FBE9B9" stroke-opacity="0.45" stroke-width="2"/>
+
+  <!-- Top kicker: CRÊ SER · IBCT -->
+  <text x="96" y="70" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" letter-spacing="1.2" fill="#FBE9B9">CRÊ SER · IBCT</text>
+
+  <!-- Main app label -->
+  <text x="96" y="107" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="900" letter-spacing="0.5" fill="#FFFFFF">RETIRO</text>
+
+  <!-- Bottom pill -->
+  <rect x="44" y="120" width="104" height="22" rx="11" fill="#F59E0B"/>
+  <text x="96" y="135" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" letter-spacing="0.8" fill="#4A0D04">IBCT · 2027</text>
 </svg>
