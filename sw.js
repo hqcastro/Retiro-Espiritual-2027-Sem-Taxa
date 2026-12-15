@@ -1,27 +1,20 @@
-const CACHE_NAME = "retiro-ibct-v149-2026-12-15";
+const CACHE_NAME = "esportes-retiro-v8-2026-12-15";
 const ARQUIVOS_LOCAIS = [
   "./",
   "./index.html",
   "./manifest.json",
   "./icon.svg",
   "./icon-192.png",
-  "./folha_exercicio_tesouraria_sem_taxa-v60.pdf",
-  "./guia_tesouraria_retiro_2027_atualizado-v60.pdf",
-  "./indice_geral_retiro_espiritual_2027-v60.pdf",
-  "./roteiro_conciliacao_pix_hub_tesouraria_2027-v6.pdf"
+  "./qrcode-esportes.png"
 ];
 const BIBLIOTECAS_EXTERNAS = [
-  "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2",
-  "https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js",
-  "https://cdn.jsdelivr.net/npm/jsqr@1.4.0/jsQR.js"
+  "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"
 ];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then(async (cache) => {
-      await Promise.allSettled(
-        ARQUIVOS_LOCAIS.map((url) => cache.add(url).catch(() => null))
-      );
+      await cache.addAll(ARQUIVOS_LOCAIS);
       await Promise.allSettled(
         BIBLIOTECAS_EXTERNAS.map((url) =>
           fetch(url, { mode: "cors" })
@@ -45,13 +38,11 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
-  const url = event.request.url;
-  if (url.includes("supabase.co")) return;
+  if (event.request.url.includes("supabase.co")) return;
 
-  const isNav =
-    event.request.mode === "navigate" ||
-    url.endsWith("/index.html") ||
-    url.endsWith("/");
+  const isNav = event.request.mode === "navigate" ||
+    (event.request.headers.get("accept") || "").includes("text/html") ||
+    event.request.url.endsWith("/index.html");
 
   if (isNav) {
     event.respondWith(
@@ -59,7 +50,7 @@ self.addEventListener("fetch", (event) => {
         .then((resposta) => {
           if (resposta && resposta.status === 200) {
             const copia = resposta.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put("./index.html", copia));
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copia));
           }
           return resposta;
         })
