@@ -1,4 +1,4 @@
-const CACHE_NAME = "retiro-ibct-v162-2026-12-18";
+const CACHE_NAME = "retiro-ibct-v163-2026-12-18";
 const ARQUIVOS_LOCAIS = [
   "./",
   "./index.html",
