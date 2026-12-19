@@ -1,4 +1,4 @@
-const CACHE_NAME = "retiro-ibct-v159-2026-12-18";
+const CACHE_NAME = "retiro-ibct-v161-2026-12-18";
 const ARQUIVOS_LOCAIS = [
   "./",
   "./index.html",
@@ -13,7 +13,8 @@ const ARQUIVOS_LOCAIS = [
 const BIBLIOTECAS_EXTERNAS = [
   "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2",
   "https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js",
-  "https://cdn.jsdelivr.net/npm/jsqr@1.4.0/jsQR.js"
+  "https://cdn.jsdelivr.net/npm/jsqr@1.4.0/jsQR.js",
+  "https://cdn.jsdelivr.net/npm/html2pdf.js@0.10.1/dist/html2pdf.bundle.min.js"
 ];
 
 self.addEventListener("install", (event) => {
