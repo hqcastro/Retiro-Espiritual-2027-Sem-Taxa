@@ -1,7 +1,7 @@
 {
   "name": "Retiro Espiritual 2027 — IBCT",
   "short_name": "Retiro IBCT 2027",
-  "description": "Sistema de Inscrições, Check-in, Refeitório e Gestão do Retiro Espiritual 2027 — IBCT",
+  "description": "Sistema de Inscrições, Check-in e Gestão do Retiro Espiritual 2027 — IBCT",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
