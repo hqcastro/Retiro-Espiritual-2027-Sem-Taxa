@@ -1,4 +1,4 @@
-const CACHE_NAME = "retiro-ibct-v234-2026-12-26";
+const CACHE_NAME = "retiro-ibct-v235-2026-12-26";
 const ARQUIVOS_LOCAIS = [
   "./",
   "./index.html",
@@ -9,7 +9,8 @@ const ARQUIVOS_LOCAIS = [
   "./guia_tesouraria_retiro_2027_atualizado-v60.pdf",
   "./indice_geral_retiro_espiritual_2027-v60.pdf",
   "./roteiro_conciliacao_pix_hub_tesouraria_2027-v6.pdf",
-  "./termo_autorizacao_preventiva_cross_retiro_2027-v2.pdf"
+  "./termo_autorizacao_preventiva_cross_retiro_2027-v2.pdf",
+  "./manual_acomodacoes_edson_retiro_2027.pdf"
 ];
 const BIBLIOTECAS_EXTERNAS = [
   "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2",
